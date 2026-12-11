@@ -24,8 +24,6 @@
 uni-app + Vue3 + TypeScript + Pinia + uniCloud
 账单增删改查、分类统计、账户管理，数据走云函数 + 云数据库。
 
-> 开发中
-
 ### 后台管理系统
 
 Vue2 + Vue Router + Element-UI + ECharts
@@ -39,4 +37,4 @@ Vue2 + Vue Router + Element-UI + ECharts
 
 ---
 
-📮 联系方式：13352717386@163.com
+📮 联系方式：Laijiahong1123@outlook.com
